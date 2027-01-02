@@ -1,4 +1,2 @@
-# app-ads.txt for "Jesus: Bible, Verse & Stickers" (uk.jesuschrist.whatsapp.stickerpack)
-# Ad network: Meta Audience Network only.
 facebook.com, 292456718704504, DIRECT, c3e20eee3f780d68
 google.com, pub-8326275396229059, DIRECT, f08c47fec0942fa0
